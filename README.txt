@@ -1,2 +1,2 @@
-RaceCompanion 25/26 v1.22.2
-Neu: Saisonuebersicht mit Rennpositionen im Statistikbereich. DNF als Auswahl bei Rennposition hinzugefuegt. DNF gibt 0 Punkte. Bestehendes Design unveraendert.
+RaceCompanion 25/26 v1.23.0
+Statistik erweitert: Saison-Highlights, Qualifying-vs.-Rennen, Saison-Podium und erweiterte Zeitfahren-Statistik. Bestehendes Design unveraendert.
