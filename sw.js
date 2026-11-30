@@ -1,4 +1,4 @@
-const C='racecompanion-1.23.3-midnight';
+const C='racecompanion-1.23.4-midnight';
 const CORE=['./','./index.html','./manifest.json','./appicon-192.png','./appicon-512.png','./teamlogos/alpine.svg','./teamlogos/aston-martin.svg','./teamlogos/audi.svg','./teamlogos/cadillac.svg','./teamlogos/ferrari.svg','./teamlogos/haas.svg','./teamlogos/mclaren.svg','./teamlogos/mercedes.svg','./teamlogos/racing-bulls.svg','./teamlogos/red-bull-racing.svg','./teamlogos/williams.svg'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));

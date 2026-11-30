@@ -1,2 +1,2 @@
-RaceCompanion 25/26 v1.23.3
-Neu: lokale, offlinefaehige Team-Logo-Marken fuer die 11 Teams der Saison 2026 in Teamstatistik, Saisonuebersicht und Zeitfahren. Team-Auswahl enthaelt Audi und Cadillac; Sauber wird durch Cadillac ersetzt. Bestehendes Layout bleibt erhalten.
+RaceCompanion 25/26 v1.23.4
+Fix: Teamlogos auf dem Handy sichtbar gemacht. Explizite relative Asset-Pfade und sichtbare Logo-Vorschau direkt unter der Teamauswahl fuer Rennen und Zeitfahren. Logos bleiben auch in Statistik/Saisonuebersicht eingebunden. Update-Cache auf 1.23.4 angehoben.
