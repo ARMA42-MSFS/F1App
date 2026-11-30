@@ -1,2 +1,2 @@
-RaceCompanion 25/26 V2.5.0
-Versionssprung von V2.0.2 auf V2.5.0. Keine Funktions- oder Designaenderungen. Zeitfahren-Rekorde pro Strecke, Saisonkalender, Statistik und alle bestehenden Funktionen bleiben unveraendert. Manifest, Service Worker, Update-URL und Backup-Kennung auf 2.5.0 aktualisiert.
+RaceCompanion 25/26 V2.5.1
+Zeitfahren-Eingabe direkt an jeder Strecke: In der Streckendetailansicht steht unter ZEITFAHREN-REKORD jetzt BESTZEIT EINTRAGEN. Der Button oeffnet die bestehende Zeitfahren-Eingabemaske mit bereits vorausgewaehlter Strecke. Die Teamauswahl bleibt explizit vorhanden; danach wird die Zeit eingegeben und gespeichert. Bestehende Rekord-Historie und Daten bleiben kompatibel.
