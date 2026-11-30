@@ -1,2 +1,2 @@
-RaceCompanion 25/26 V2.0.1
-Jahreskalender erweitert: Bei abgeschlossenen Rennen werden Rennposition, Qualifikationsposition und Punkte gemeinsam angezeigt. Bei einem offenen Rennwochenende zeigt der Kalender die bereits gespeicherte Qualifikationsposition. V2 Statistikstruktur und bestehendes Design unveraendert.
+RaceCompanion 25/26 V2.1.0
+Entschlackte V2: untere Navigation auf Home, Rennen, Kalender, Statistik und Mehr reduziert. Zeitfahren/Bestzeiten in Statistik integriert; Strecken ueber Mehr erreichbar. Trophaeenschrank inklusive UI und Berechnungslogik vollstaendig entfernt. Kernfunktionen Rennen, Saisonkalender, Statistik, Bestzeiten, Daten/Backup und Update bleiben erhalten.
