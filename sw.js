@@ -1,4 +1,4 @@
-const C='racecompanion-1.23.5-stable';
+const C='racecompanion-2.0.1';
 const CORE=['./','./index.html','./manifest.json','./appicon-192.png','./appicon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
