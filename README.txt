@@ -1,2 +1,2 @@
-RaceCompanion 25/26 v1.21.1
-Aenderung: Datum bei persoenlichen Zeitfahr-Bestzeiten sichtbar. Optik und bestehendes Design unveraendert.
+RaceCompanion 25/26 v1.22.0
+Statistik-Ausbau: Bestzeiten-Historie, Rekordverbesserung, Streckenprofile, Form letzte 5, persoenliche Rekorde, Teamstatistik und Saisonvergleich. Bestehendes Design unveraendert. Neues Racing-App-Logo enthalten.
