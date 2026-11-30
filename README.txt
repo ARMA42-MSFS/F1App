@@ -1,2 +1,2 @@
-RaceCompanion 25/26 v1.23.1
-Neu: APP AKTUALISIEREN unter Einstellungen. Service Worker nutzt fuer index.html Network-first statt Cache-first, prueft Updates aktiv und loescht alte App-Caches. Lokale Renn-, Saison- und Bestzeitdaten bleiben erhalten. Bestehendes Design unveraendert.
+RaceCompanion 25/26 v1.23.3
+Neu: lokale, offlinefaehige Team-Logo-Marken fuer die 11 Teams der Saison 2026 in Teamstatistik, Saisonuebersicht und Zeitfahren. Team-Auswahl enthaelt Audi und Cadillac; Sauber wird durch Cadillac ersetzt. Bestehendes Layout bleibt erhalten.
