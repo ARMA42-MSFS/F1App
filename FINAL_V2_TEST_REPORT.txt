@@ -1,0 +1,15 @@
+RaceCompanion 25/26 V2.0 FINAL
+PASS JavaScript syntax
+PASS Service Worker syntax
+PASS Manifest JSON
+PASS ZIP integrity
+PASS Saisonarchiv
+PASS Quali- und Race-Zeiten im Kalender
+PASS Positionsdelta
+PASS Podiumsfarben
+PASS Naechstes Rennen Hervorhebung
+PASS Landesfarben
+PASS 6-Tab Navigation
+PASS Trophaeen entfernt
+PASS Updatefunktion vorhanden
+Status: FINAL BASELINE - weitere Erweiterungen ab V2.1.x oder V2.2 nach Freigabe.
