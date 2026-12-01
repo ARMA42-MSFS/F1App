@@ -1,2 +1,2 @@
-RaceCompanion 25/26 V2.5.1
-Zeitfahren-Eingabe direkt an jeder Strecke: In der Streckendetailansicht steht unter ZEITFAHREN-REKORD jetzt BESTZEIT EINTRAGEN. Der Button oeffnet die bestehende Zeitfahren-Eingabemaske mit bereits vorausgewaehlter Strecke. Die Teamauswahl bleibt explizit vorhanden; danach wird die Zeit eingegeben und gespeichert. Bestehende Rekord-Historie und Daten bleiben kompatibel.
+RaceCompanion 25/26 V2.5.8
+Home weiter entschlackt: doppelte Saisonstatistik, Uhrzeit, offenes Rennwochenende, letztes Ergebnis und beschreibender Einleitungstext entfernt. Home dient jetzt nur noch als Start-/Funktionshub mit aktiver Saison, vier Hauptfunktionen und drei Verwaltungs-Schnellzugriffen. Fachinformationen bleiben auf Kalender, Strecken und Statistik.
