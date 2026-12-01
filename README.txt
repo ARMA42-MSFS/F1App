@@ -1,2 +1,2 @@
-RaceCompanion 25/26 V3.8.0 FULL ROADMAP
-Enthaelt die Erweiterungen aus V3.6.2 bis V3.8: Race-Weekend-Statuschips inkl. Sprint, Season-Control-Fortschritt, Track Performance, Bestzeiten-Leaderboard, Rekordentwicklung, Career-Milestone-Popups, Pit-Wall-Summary, Telemetrie-Saisonverlauf mit Quali/Race/Sprint, Positionsgewinn-Auswertung und erweiterten Saisonvergleich. V3.6.1 Flaggen- und Sprintbasis bleibt erhalten.
+RaceCompanion 25/26 V3.8.1 STATIC 3D FLAGS
+Wehende Flaggenanimation vollstaendig deaktiviert. Landesflaggen im Kalender werden jetzt statisch mit 3D-Stoffrelief dargestellt: feste helle/dunkle Materialfalten, obere Lichtkante, tiefe Schattenfalten, leichte Stoffwoelbung und staerkere Tiefenstaffelung. Keine Bewegung/Animation. Flaggen bleiben im Header und Q/R/Sprint-Instrumente unveraendert. V3.8 Funktionen bleiben erhalten.
