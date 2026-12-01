@@ -1,2 +1,2 @@
-RaceCompanion 25/26 V3.8.4 SEASON DELETE PERSISTENCE FIX
-Fehler behoben: Saison 2025 wurde nach jedem Neustart/Aktualisieren automatisch neu erzeugt. repairSeasons und der isolierte Kalender-Renderer legen geloeschte Standardjahre jetzt nicht mehr neu an. Nur wenn gar keine Saison mehr vorhanden ist, wird als Notfall eine leere Saison 2026 erzeugt. Saisons, die weiterhin Renndaten besitzen, werden bewusst wiederhergestellt, damit vorhandene Rennen nicht unsichtbar werden. Kalender-Fallback erzeugt ebenfalls keine 2025 mehr.
+RaceCompanion 25/26 V3.10 STABLE
+Stable-Baseline auf Basis von V3.8.4. Neu: Data Integrity Anzeige fuer Saisons/Rennen/Rekorde/Tracks sowie verwaiste, doppelte Rennen und ungueltige Zeiten; Backup-Analyse; sichtbarer PWA-/Cache-/Service-Worker-Status; Statistik-Team/Event-Filter und Diagrammumschalter. V3.8 Race-Control, Sprint, statische 3D-Flaggen und Saisonloeschfix bleiben enthalten.

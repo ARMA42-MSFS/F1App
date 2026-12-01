@@ -1,0 +1,13 @@
+RaceCompanion V3.10 STABLE
+PASS JS syntax
+PASS SW syntax
+PASS ZIP integrity
+PASS calendar/tracks/stats isolated
+PASS season delete persistence
+PASS sprint 2026
+PASS static 3D flags
+PASS data integrity diagnostics
+PASS backup analysis
+PASS PWA status
+PASS stats controls
+STATUS FROZEN STABLE BASELINE
