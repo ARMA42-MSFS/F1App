@@ -1,2 +1,2 @@
-RaceCompanion 25/26 V3.6.1 WAVING FLAGS
-Kalenderflaggen realistischer ausgearbeitet: vorhandene lokale Landesflaggen erhalten langsame perspektivische Wellenbewegung, bewegte Stoff-Lichtkanten, dunklere Falten und dezent wechselnde Helligkeit/Saettigung. Verschiedene Rennkarten laufen zeitversetzt, sodass die Bewegung organischer wirkt. Flaggen bleiben nur im Header; Q/R-Instrumente unveraendert praesent. prefers-reduced-motion deaktiviert die Animation. Vollstaendig offline.
+RaceCompanion 25/26 V3.8.0 FULL ROADMAP
+Enthaelt die Erweiterungen aus V3.6.2 bis V3.8: Race-Weekend-Statuschips inkl. Sprint, Season-Control-Fortschritt, Track Performance, Bestzeiten-Leaderboard, Rekordentwicklung, Career-Milestone-Popups, Pit-Wall-Summary, Telemetrie-Saisonverlauf mit Quali/Race/Sprint, Positionsgewinn-Auswertung und erweiterten Saisonvergleich. V3.6.1 Flaggen- und Sprintbasis bleibt erhalten.

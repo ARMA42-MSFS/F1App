@@ -1,0 +1,12 @@
+PASS weekend status
+PASS season progress
+PASS track performance
+PASS time leaderboard
+PASS milestones
+PASS pit wall summary
+PASS telemetry Quali/Race/Sprint
+PASS position gain chart
+PASS season delta
+PASS JS syntax
+PASS SW syntax
+PASS ZIP integrity
