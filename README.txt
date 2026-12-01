@@ -1,2 +1,2 @@
-RaceCompanion 25/26 V2.5.8
-Home weiter entschlackt: doppelte Saisonstatistik, Uhrzeit, offenes Rennwochenende, letztes Ergebnis und beschreibender Einleitungstext entfernt. Home dient jetzt nur noch als Start-/Funktionshub mit aktiver Saison, vier Hauptfunktionen und drei Verwaltungs-Schnellzugriffen. Fachinformationen bleiben auf Kalender, Strecken und Statistik.
+RaceCompanion 25/26 V2.5.11
+Kalender: Streckenname und Landesangabe deutlich groesser und besser lesbar. Streckenname 16 px / mobil sehr schmal 14 px, Landesangabe 12 px / mobil sehr schmal 11 px. Quali-/Race-Kacheln und restliches Layout unveraendert.
