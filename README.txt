@@ -1,2 +1,2 @@
-RaceCompanion 25/26 V3.3.0
-Roadmap V3.1 bis V3.3: Next Race, Saisonabschluss, Saisonvergleich, drei Statistikvisualisierungen (Saisonverlauf, Positionsgewinne, Zeitfahren-Entwicklung) und neues V3-Streckendetail. V3.0.2 Racing-Popups und stabile V2.5-Daten-/Renderbasis bleiben erhalten.
+RaceCompanion 25/26 V3.4.2 DEPTH SYSTEM
+3D-Effekte ausgearbeitet: gestaffelte Panel-Schatten und Metallkanten, Lichtglanz auf Kacheln, mechanisch drueckbare Buttons mit realem Hub, eingelassene Eingabefelder, vertiefte Bottom-Navigation, plastischere Quali/Race-Kacheln, Popups mit staerkerer Tiefenstaffelung. Touchfeedback bleibt kurz und mobilfreundlich; prefers-reduced-motion wird respektiert. Funktionen/Data bleiben unveraendert.
