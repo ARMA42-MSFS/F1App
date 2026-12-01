@@ -1,0 +1,12 @@
+RaceCompanion V3.11.1 UX CLEANUP
+PASS modern action rows
+PASS consistent admin buttons
+PASS consistent form geometry
+PASS consistent page header spacing
+PASS track detail exception preserved
+PASS calendar flag layers preserved
+PASS Data Integrity retained
+PASS Sprint retained
+PASS JS syntax
+PASS SW syntax
+PASS ZIP integrity
