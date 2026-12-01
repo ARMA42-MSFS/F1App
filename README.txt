@@ -1,2 +1,2 @@
-RaceCompanion 25/26 V2.5.24 STATISTICS RUNTIME FIX
-Ursache des Statistikfehlers behoben: statsMode war nicht deklariert und verursachte beim Oeffnen einen ReferenceError. statsMode wird jetzt sicher mit season initialisiert. Alle vier Tabs SAISON, ALL TIME, TEAMS und RECORDS werden im eigenstaendigen Statistik-Renderer verarbeitet. Fehleranzeige zeigt kuenftig die konkrete technische Meldung. Kalender- und Strecken-Hotfixes bleiben erhalten.
+RaceCompanion 25/26 V2.5.25
+Statistik-Layout: 14 px vertikaler Abstand zwischen den Tabs SAISON / ALL TIME / TEAMS / RECORDS und dem Statistikinhalt. Statistik-Laufzeitfix aus V2.5.24 unveraendert beibehalten.
