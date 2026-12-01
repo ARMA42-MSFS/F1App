@@ -1,2 +1,2 @@
-RaceCompanion 25/26 V2.5 STABLE
-Eingefrorene Stable-Baseline auf Basis von V2.5.28. Keine Funktionsaenderungen. Kalender, Strecken und Statistik sind isoliert gerendert; Saison/ALL TIME/Teams/Records, Saisonloeschen, Cursor-Autoadvance, Records-Abstaende und Teamvergleich-Abstaende enthalten. Neue Erweiterungen ab einer neuen Versionslinie.
+RaceCompanion 25/26 V3.15.5 RC TIME INPUT FIT
+Android Eingabefix fuer Zeitfelder. Minuten, Sekunden und Tausendstel verwenden jetzt garantierte responsive Mindestbreiten; Tausendstel erhalten bewusst den groessten Anteil. Schrift und Innenabstaende reduzieren sich auf schmalen Screens. Sprint-Platz bekommt weniger, Sprint-Zeit mehr horizontalen Raum. Unter 340 px wechseln Platz und Zeit untereinander. Gilt auch fuer Qualifying, Rennen und Zeitfahren. Bestehende Datenlogik unveraendert.
