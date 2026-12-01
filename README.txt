@@ -1,2 +1,2 @@
-RaceCompanion 25/26 V3.15.9 RC VIVID COLOR
-Farbsystem kraeftiger und lebendiger abgestimmt. Racing-Rot, Cyan, Blau, Violett, Amber und Performance-Gruen wurden deutlich gesaettigter; Slate/Gunmetal-Hintergrund heller und farbiger. Liquid-Glass/3D bleibt erhalten, Karten wirken aber weniger grau. Quali jetzt kontrastreicher Stahlblau, Race klares Racing-Rot, Sprint leuchtender Amber, aktive Navigation und Statuszustaende staerker differenziert. Manifest-Theme auf Racing-Rot angepasst.
+RaceCompanion 25/26 V3.16.1 PREMIUM FINAL
+Premium Motorsport Cockpit: Graphit/Anthrazit, Smoke Glass, Titan/Silber und Racing-Rot. Bestehende Datenkeys und Funktionslogik bleiben unveraendert.

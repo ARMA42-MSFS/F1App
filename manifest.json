@@ -1,13 +1,13 @@
 {
-  "id": "./?v=3.15.9-rc",
+  "id": "./?v=3.16.1-premium",
   "name": "RaceCompanion 25/26",
   "short_name": "RaceCompanion",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "background_color": "#2b394c",
-  "theme_color": "#ff2345",
+  "background_color": "#090b0f",
+  "theme_color": "#ff203d",
   "icons": [
     {
       "src": "appicon-192.png",
