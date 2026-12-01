@@ -1,0 +1,13 @@
+PASS based on V2.5.14 HOTFIX
+PASS render() exists
+PASS no renderForm recursion
+PASS renderCalendar exists
+PASS calendarSeason selector exists
+PASS TRACKS renderer exists
+PASS cursor auto advance
+PASS ALL TIME handler
+PASS calendar spacing
+PASS safe button feedback
+PASS JS syntax
+PASS SW syntax
+PASS ZIP integrity

@@ -1,2 +1,2 @@
-RaceCompanion 25/26 V2.5.19
-Kleine Touch-Animation fuer Schaltflaechen: beim Druecken geringes Scale-Feedback, beim Loslassen kurzer dezenter roter Pulse. Navigation und Home-Kacheln reagieren ebenfalls. prefers-reduced-motion wird beruecksichtigt. Funktionen und Datenlogik unveraendert.
+RaceCompanion 25/26 V2.5.20 CALENDAR HOTFIX
+Neu auf der stabilen V2.5.14 HOTFIX-Basis aufgebaut, um den erneut aufgetretenen Kalender-/Renderfehler zu vermeiden. Zentrale render()- und Kalenderlogik aus dem Hotfix unveraendert uebernommen. Sichere spaetere Patches neu aufgesetzt: Android Cursor-Autoadvance, ALL TIME Handler, 7px Kalenderabstand und minimales Button-Press-Feedback. Keine Aenderung an Rennen oder Zeitfahrdaten.
