@@ -1,2 +1,2 @@
-RaceCompanion 25/26 V3.6.0 SPRINT WEEKENDS
-Sprint-Rennen fuer die offiziellen sechs F1-Sprint-Wochenenden 2026 integriert: Shanghai, Miami, Montreal, Silverstone, Zandvoort und Singapur. Eingabeseite zeigt dort automatisch Sprint-Platz und Sprint-schnellste-Runde. Kalender markiert Sprint-Wochenenden mit Amber-SPRINT-Badge und zeigt gespeicherte Sprintresultate. Statistik enthaelt Sprints, Sprint-Siege und Sprint-Podien. Bestehende Rennen/Bestzeiten bleiben kompatibel.
+RaceCompanion 25/26 V3.6.1 WAVING FLAGS
+Kalenderflaggen realistischer ausgearbeitet: vorhandene lokale Landesflaggen erhalten langsame perspektivische Wellenbewegung, bewegte Stoff-Lichtkanten, dunklere Falten und dezent wechselnde Helligkeit/Saettigung. Verschiedene Rennkarten laufen zeitversetzt, sodass die Bewegung organischer wirkt. Flaggen bleiben nur im Header; Q/R-Instrumente unveraendert praesent. prefers-reduced-motion deaktiviert die Animation. Vollstaendig offline.
