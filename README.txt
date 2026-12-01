@@ -1,2 +1,2 @@
-RaceCompanion 25/26 V2.5.12
-Kalender-Wiederherstellung: Saisonarchiv-Auswahl wird bei jedem Oeffnen des Kalenders eigenstaendig neu aufgebaut. Gespeicherte Saisons/Jahre inklusive Archiv-Markierung sind auswählbar. Alle 25 Strecken werden unabhaengig von vorhandenen Rennergebnissen gerendert. Streckenname und Land verwenden nun explizite Kalenderklassen statt fragiler nth-child-Regeln. Q/R-Kacheln, Landesfarben und Positionsdelta bleiben erhalten.
+RaceCompanion 25/26 V2.5.13
+f1seasons wird beim Start validiert und sicher repariert. Doppelte/ungueltige Saisonobjekte werden bereinigt, Saisons aus vorhandenen Rennen wieder aufgenommen und fehlende 2025/2026 Eintraege ergaenzt. Eine ungueltige aktive Saison wird korrigiert. Rennen und Zeitfahr-Rekorde werden nicht geloescht. Alte Rennen ohne season werden einmalig 2026 zugeordnet. Teilimporte ueberschreiben Zeitfahr-Rekorde nicht mehr mit einer leeren Liste.

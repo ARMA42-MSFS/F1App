@@ -1,0 +1,13 @@
+RaceCompanion V2.5.13 SEASON REPAIR
+PASS repairSeasons present
+PASS duplicate/invalid season cleanup
+PASS race-linked season recovery
+PASS 2025/2026 fallback
+PASS activeSeason validation
+PASS no race deletion in repair
+PASS no timeTrial deletion in repair
+PASS partial import preserves existing timeTrials
+PASS JavaScript syntax
+PASS Service Worker syntax
+PASS Manifest JSON
+PASS ZIP integrity
