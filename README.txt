@@ -1,2 +1,2 @@
-RaceCompanion 25/26 V3.8.2 LIGHTER BACKGROUND
-Gesamter App-Hintergrund moderat aufgehellt. Graphit/Carbon bleibt erhalten, Schwarz wird jedoch auf ein helleres Gunmetal-Graphit angehoben. Panels und Karten ebenfalls leicht heller fuer bessere Trennung. Racing-Rot, statische 3D-Flaggen, Q/R-Instrumente und alle V3.8-Funktionen bleiben unveraendert.
+RaceCompanion 25/26 V3.8.3 FULL-WIDTH 3D FLAGS
+Kalenderflaggen ueber die komplette Breite jeder Rennkarte erweitert. Flaggenheader jetzt 76 px hoch, fast voll sichtbar und statisch. Staerkeres 3D-Stoffrelief mit festen Lichtkanten, dunklen Falten, Materialwoelbung und Tiefenschatten. Links bleibt ein Lesbarkeitsverlauf fuer Runde/Strecke/Land, rechts ist die Flagge deutlich praesent. Keine Animation. Q/R/Sprint-Instrumente und V3.8-Funktionen bleiben unveraendert.
