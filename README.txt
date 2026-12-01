@@ -1,2 +1,2 @@
-RaceCompanion 25/26 V3.11.1 UX CLEANUP
-UX-Konsolidierung auf V3.11.0-Basis ohne Funktionsaenderungen. Verwaltungs- und Hubseiten verwenden einheitliche moderne Action Rows, konsistente Touch-Hoehen, gleiche Radien, Input-Geometrie, Listen-/Kartenoberflaechen und Header-Abstaende. Dynamisches Streckendetail bleibt ohne leeren H1. Alte visuelle Pseudo-Layer werden unter der finalen V3.11 UX neutralisiert, Kalender-Flaggenlayer bleiben explizit erhalten. V3.10/V3.11 Daten- und Renderlogik unveraendert.
+RaceCompanion 25/26 V3.15.1 RC
+Bottom-Navigation Hotfix: Reiterleiste wird jetzt geometrisch exakt ueber left:50% + translateX(-50%) zentriert, statt von konkurrierenden left/right-Regeln abzuhaengen. Breite 100% minus 20px, maximal 500px; auf sehr kleinen Displays minus 14px. Sechs Tabs bleiben gleich breit und Inhalt/Icons werden innerhalb jedes Tabs zentriert. V3.15 RC Funktionen unveraendert.

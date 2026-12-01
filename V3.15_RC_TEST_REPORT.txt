@@ -1,0 +1,17 @@
+RaceCompanion V3.15 RC
+PASS JavaScript syntax
+PASS Service Worker syntax
+PASS Manifest JSON
+PASS ZIP integrity
+PASS 18 pages
+PASS render dependency scan
+PASS calendar isolated route
+PASS tracks isolated route
+PASS stats isolated route
+PASS 25 tracks
+PASS sprint 2026 x6
+PASS Data Integrity present
+PASS no driver feature
+PASS UX cleanup retained
+PASS RC self-test present
+STATUS: RELEASE CANDIDATE - not yet frozen stable
