@@ -1,2 +1,2 @@
-RaceCompanion 25/26 V3.15.8 RC LIQUID 3D
-Liquid Glass und 3D-Tiefenwirkung verstaerkt, ohne neue Funktionen. Hauptkarten nutzen 24px Blur/Saturation, staerkere Glaslichtkanten und weichere Raumtiefe. Haupt-/Sekundaerbuttons besitzen mechanischen Hub, Inputs sind plastisch eingelassen, Statistik- und Kalenderinstrumente haben zusaetzliche Tiefenschatten. Bottom-Navigation nutzt 30px Blur und plastische aktive Tabs. Friendly-Light-UX und breites Mobile-Layout bleiben erhalten.
+RaceCompanion 25/26 V3.15.9 RC VIVID COLOR
+Farbsystem kraeftiger und lebendiger abgestimmt. Racing-Rot, Cyan, Blau, Violett, Amber und Performance-Gruen wurden deutlich gesaettigter; Slate/Gunmetal-Hintergrund heller und farbiger. Liquid-Glass/3D bleibt erhalten, Karten wirken aber weniger grau. Quali jetzt kontrastreicher Stahlblau, Race klares Racing-Rot, Sprint leuchtender Amber, aktive Navigation und Statuszustaende staerker differenziert. Manifest-Theme auf Racing-Rot angepasst.
