@@ -1,0 +1,9 @@
+PASS statsMode declared before use
+PASS SAISON renderer
+PASS ALL TIME renderer
+PASS TEAMS renderer
+PASS RECORDS renderer
+PASS empty race list
+PASS JS syntax
+PASS SW syntax
+PASS ZIP integrity

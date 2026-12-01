@@ -1,2 +1,2 @@
-RaceCompanion 25/26 V2.5.23 STATISTICS HOTFIX
-Statistikseite analog Kalender/Strecken entkoppelt und robust neu gerendert. Saison/ALL TIME funktionieren direkt, Kernwerte werden aus f1races berechnet, Fehler-Fallback verhindert leere Statistikseite. Home-Schrift vergroessert: Kacheltitel 15 px, Untertitel 11 px, Icons 25 px. Kalender- und Strecken-Isolation bleiben erhalten.
+RaceCompanion 25/26 V2.5.24 STATISTICS RUNTIME FIX
+Ursache des Statistikfehlers behoben: statsMode war nicht deklariert und verursachte beim Oeffnen einen ReferenceError. statsMode wird jetzt sicher mit season initialisiert. Alle vier Tabs SAISON, ALL TIME, TEAMS und RECORDS werden im eigenstaendigen Statistik-Renderer verarbeitet. Fehleranzeige zeigt kuenftig die konkrete technische Meldung. Kalender- und Strecken-Hotfixes bleiben erhalten.
