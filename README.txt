@@ -1,2 +1,2 @@
-RaceCompanion 25/26 V2.5.11
-Kalender: Streckenname und Landesangabe deutlich groesser und besser lesbar. Streckenname 16 px / mobil sehr schmal 14 px, Landesangabe 12 px / mobil sehr schmal 11 px. Quali-/Race-Kacheln und restliches Layout unveraendert.
+RaceCompanion 25/26 V2.5.12
+Kalender-Wiederherstellung: Saisonarchiv-Auswahl wird bei jedem Oeffnen des Kalenders eigenstaendig neu aufgebaut. Gespeicherte Saisons/Jahre inklusive Archiv-Markierung sind auswählbar. Alle 25 Strecken werden unabhaengig von vorhandenen Rennergebnissen gerendert. Streckenname und Land verwenden nun explizite Kalenderklassen statt fragiler nth-child-Regeln. Q/R-Kacheln, Landesfarben und Positionsdelta bleiben erhalten.
