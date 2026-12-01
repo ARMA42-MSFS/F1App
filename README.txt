@@ -1,2 +1,2 @@
-RaceCompanion 25/26 V3.10 STABLE
-Stable-Baseline auf Basis von V3.8.4. Neu: Data Integrity Anzeige fuer Saisons/Rennen/Rekorde/Tracks sowie verwaiste, doppelte Rennen und ungueltige Zeiten; Backup-Analyse; sichtbarer PWA-/Cache-/Service-Worker-Status; Statistik-Team/Event-Filter und Diagrammumschalter. V3.8 Race-Control, Sprint, statische 3D-Flaggen und Saisonloeschfix bleiben enthalten.
+RaceCompanion 25/26 V3.11.0 MODERN APP UX
+Neue UX-Linie auf eingefrorener V3.10 STABLE-Basis. Moderner 2026 Mobile-App-Look: helleres Graphit, subtile Glass-/Blur-Flaechen, groessere Abstaende, weichere 18px Karten, pillenfoermige Statuschips, floating Bottom Navigation, modernere Formfelder, kompaktere Buttons und klarere Typohierarchie. Race-Control Q/R, Sprint, statische 3D-Flaggen, Data Integrity und V3.10 Funktionen bleiben unveraendert. V3.10 STABLE wird nicht ueberschrieben.
