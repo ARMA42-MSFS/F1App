@@ -1,2 +1,2 @@
-RaceCompanion 25/26 V3.15.7 RC WIDER MOBILE
-Smartphone-Layout nochmals verbreitert: Seitenrand auf 6 px reduziert, unter 380 px auf 4 px. Karten, Kalender, Eingabe, Statistik und Hubbereiche nutzen damit praktisch die komplette Displaybreite. Bottom-Navigation nutzt Displaybreite minus 8 px bzw. minus 6 px auf kleinen Handys. Safe-Area Insets bleiben erhalten. Zeitfeld-Fix und Friendly-Light-UX bleiben unveraendert.
+RaceCompanion 25/26 V3.15.8 RC LIQUID 3D
+Liquid Glass und 3D-Tiefenwirkung verstaerkt, ohne neue Funktionen. Hauptkarten nutzen 24px Blur/Saturation, staerkere Glaslichtkanten und weichere Raumtiefe. Haupt-/Sekundaerbuttons besitzen mechanischen Hub, Inputs sind plastisch eingelassen, Statistik- und Kalenderinstrumente haben zusaetzliche Tiefenschatten. Bottom-Navigation nutzt 30px Blur und plastische aktive Tabs. Friendly-Light-UX und breites Mobile-Layout bleiben erhalten.
