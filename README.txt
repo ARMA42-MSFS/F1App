@@ -1,2 +1,2 @@
-RaceCompanion 25/26 V2.5.27
-Records-Abstand korrigiert: 12 px fester vertikaler Abstand zwischen den Records-Zeilen, 10 px horizontal. Die breite untere Records-Kachel bekommt zusaetzlich 4 px Abstand nach oben. Zurueck-Button 14 px vom Records-Bereich getrennt.
+RaceCompanion 25/26 V2.5.28
+Teamvergleich-Abstand korrigiert: Teamkarten werden als eigene vertikale Liste mit 10 px Abstand dargestellt, auf sehr schmalen Displays 8 px. Jede Teamkarte erhaelt einen klaren Rahmen und eigenen Hintergrund. 14 px Abstand zum folgenden Button. Records-Abstand aus V2.5.27 bleibt erhalten.
