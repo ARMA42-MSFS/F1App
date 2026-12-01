@@ -1,2 +1,2 @@
-RaceCompanion 25/26 V2.5 STABLE
-Eingefrorene Stable-Baseline auf Basis von V2.5.28. Keine Funktionsaenderungen. Kalender, Strecken und Statistik sind isoliert gerendert; Saison/ALL TIME/Teams/Records, Saisonloeschen, Cursor-Autoadvance, Records-Abstaende und Teamvergleich-Abstaende enthalten. Neue Erweiterungen ab einer neuen Versionslinie.
+RaceCompanion 25/26 V3.0.1
+V3 Popups konkretisiert. Erfolgreiches Speichern nutzt kompakte Toasts. Destruktive Aktionen verwenden das eigene V3 Bottom-Sheet mit klaren Titeln, Konsequenzen und beschrifteten Buttons: Saison loeschen (zweistufig), Saison zuruecksetzen und komplette App-Daten loeschen (zweistufig). Native confirm-Dialoge fuer diese Aktionen ersetzt.

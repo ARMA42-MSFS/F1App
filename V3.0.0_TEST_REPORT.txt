@@ -1,0 +1,10 @@
+RaceCompanion V3.0.0
+PASS based on frozen V2.5 STABLE
+PASS V3 brighter UX skin
+PASS popup infrastructure
+PASS toast infrastructure
+PASS button touch feedback
+PASS render functions retained
+PASS JS syntax
+PASS SW syntax
+PASS ZIP integrity
