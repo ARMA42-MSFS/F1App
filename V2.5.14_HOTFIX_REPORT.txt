@@ -1,0 +1,11 @@
+PASS render function exists
+PASS no renderForm recursion
+PASS guarded go routing
+PASS calendar renderer callable
+PASS season selector renderer callable
+PASS tracks renderer callable
+PASS stats renderer callable
+PASS races/timeTrials untouched by hotfix
+PASS JavaScript syntax
+PASS Service Worker syntax
+PASS ZIP integrity

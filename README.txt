@@ -1,2 +1,2 @@
-RaceCompanion 25/26 V2.5.13
-f1seasons wird beim Start validiert und sicher repariert. Doppelte/ungueltige Saisonobjekte werden bereinigt, Saisons aus vorhandenen Rennen wieder aufgenommen und fehlende 2025/2026 Eintraege ergaenzt. Eine ungueltige aktive Saison wird korrigiert. Rennen und Zeitfahr-Rekorde werden nicht geloescht. Alte Rennen ohne season werden einmalig 2026 zugeordnet. Teilimporte ueberschreiben Zeitfahr-Rekorde nicht mehr mit einer leeren Liste.
+RaceCompanion 25/26 V2.5.14 HOTFIX
+Zentrale Renderlogik wiederhergestellt. Fehlende render()-Funktion, defekte renderForm-Rekursion und undefinierte Variablen entfernt. Sichere Navigation und Renderer fuer Home, Statistik, Kalender, Strecken, Saisons, Vergleich, Teamvergleich, Records und Datenstatus hergestellt. Saison-Reparatur aus V2.5.13 bleibt erhalten. Rennen und Zeitfahr-Rekorde werden nicht geloescht.
