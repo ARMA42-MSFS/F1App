@@ -1,2 +1,2 @@
-RaceCompanion 25/26 V3.5.1 FLAG HEADERS
-Kalenderflaggen wie im freigegebenen Race-Control-Entwurf: Landesflagge nur noch als deutlich sichtbarer Header-Banner hinter Rundennummer, Strecke und Land; Q/R-Instrumente bleiben frei und maximal praesent. Dunkler Lesbarkeitsverlauf links, staerkere Flaggenfarben rechts, Next-Race-Rahmen bleibt. Alle Flaggen werden lokal per CSS erzeugt und funktionieren offline. V3.5.0 Design und Datenlogik unveraendert.
+RaceCompanion 25/26 V3.6.0 SPRINT WEEKENDS
+Sprint-Rennen fuer die offiziellen sechs F1-Sprint-Wochenenden 2026 integriert: Shanghai, Miami, Montreal, Silverstone, Zandvoort und Singapur. Eingabeseite zeigt dort automatisch Sprint-Platz und Sprint-schnellste-Runde. Kalender markiert Sprint-Wochenenden mit Amber-SPRINT-Badge und zeigt gespeicherte Sprintresultate. Statistik enthaelt Sprints, Sprint-Siege und Sprint-Podien. Bestehende Rennen/Bestzeiten bleiben kompatibel.
