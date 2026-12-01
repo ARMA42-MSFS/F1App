@@ -1,2 +1,2 @@
-RaceCompanion 25/26 V3.15.1 RC
-Bottom-Navigation Hotfix: Reiterleiste wird jetzt geometrisch exakt ueber left:50% + translateX(-50%) zentriert, statt von konkurrierenden left/right-Regeln abzuhaengen. Breite 100% minus 20px, maximal 500px; auf sehr kleinen Displays minus 14px. Sechs Tabs bleiben gleich breit und Inhalt/Icons werden innerhalb jedes Tabs zentriert. V3.15 RC Funktionen unveraendert.
+RaceCompanion 25/26 V3.15.2 RC LIQUID GLASS
+Liquid Glass zur modernen V3.15-RC-UX zurueckgebracht. Hintergrund deutlich lebendiger mit radialen Racing-Rot-, Blau-, Cyan- und Violett-Lichtfeldern auf Graphit, ohne Fotohintergrund. Karten, Navigation, Popups und Toasts verwenden halbtransparente Glassflaechen mit Blur/Saturation und feinen inneren Lichtkanten. Kalenderflaggen und Q/R/Sprint-Instrumente bleiben gut lesbar. Zentrierter Nav-Fix aus V3.15.1 bleibt erhalten.
