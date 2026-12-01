@@ -1,2 +1,2 @@
-RaceCompanion 25/26 V3.15.4 RC FULL WIDTH MOBILE
-Mobile Breite korrigiert: alte schmale App-Canvas-Begrenzungen werden auf Smartphones vollstaendig aufgehoben. App/Page/Kalender/Strecken/Statistik nutzen die komplette verfuegbare Bildschirmbreite mit nur 9-12 px Sicherheitsrand. Safe-Area Insets werden beruecksichtigt. Bottom-Navigation bleibt exakt zentriert und nutzt nahezu die volle Breite. Erst ab 600 px wird wieder eine Tablet-Maxbreite verwendet. Liquid Glass und Racing-Licht-Hintergrund bleiben erhalten.
+RaceCompanion 25/26 V2.5 STABLE
+Eingefrorene Stable-Baseline auf Basis von V2.5.28. Keine Funktionsaenderungen. Kalender, Strecken und Statistik sind isoliert gerendert; Saison/ALL TIME/Teams/Records, Saisonloeschen, Cursor-Autoadvance, Records-Abstaende und Teamvergleich-Abstaende enthalten. Neue Erweiterungen ab einer neuen Versionslinie.
