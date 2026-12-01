@@ -1,16 +1,18 @@
-RaceCompanion 25/26 v1.23.5 STABLE - statische Funktionspruefung
-PASS - JavaScript Syntax
-PASS - Manifest JSON
-PASS - Service Worker Syntax
-PASS - PWA Icons 192/512 vorhanden
-PASS - Teamlogo-Code und Teamlogo-Dateipfade entfernt
-PASS - keine leeren Teamlogo-Platzhalter
-PASS - Teamnamen bleiben in Rennen/Zeitfahren/Statistik erhalten
-PASS - Cadillac in Rennen und Zeitfahren vorhanden
-PASS - DNF/DNS/DSQ Rennpositionen vorhanden
-PASS - Statistik Mobile Fix vorhanden
-PASS - Saisonuebersicht/Highlights/Podium vorhanden
-PASS - Bestzeiten Datum/History vorhanden
-PASS - APP AKTUALISIEREN vorhanden
-PASS - Version/Cache/Backup-Metadaten auf 1.23.5
-Hinweis: Browser-/Touch-End-to-End-Test wurde nicht automatisiert ausgefuehrt.
+RaceCompanion V2.5 STABLE
+PASS JavaScript syntax
+PASS Service Worker syntax
+PASS Manifest JSON
+PASS ZIP integrity
+PASS render()
+PASS calendar isolated
+PASS tracks isolated
+PASS stats isolated
+PASS 25 tracks
+PASS calendar year selector
+PASS SAISON / ALL TIME / TEAMS / RECORDS
+PASS season delete
+PASS cursor auto advance
+PASS records spacing
+PASS team compare spacing
+PASS no driver function
+STATUS: FROZEN STABLE BASELINE

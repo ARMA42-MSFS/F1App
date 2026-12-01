@@ -1,2 +1,2 @@
-RaceCompanion 25/26 V2.5.28
-Teamvergleich-Abstand korrigiert: Teamkarten werden als eigene vertikale Liste mit 10 px Abstand dargestellt, auf sehr schmalen Displays 8 px. Jede Teamkarte erhaelt einen klaren Rahmen und eigenen Hintergrund. 14 px Abstand zum folgenden Button. Records-Abstand aus V2.5.27 bleibt erhalten.
+RaceCompanion 25/26 V2.5 STABLE
+Eingefrorene Stable-Baseline auf Basis von V2.5.28. Keine Funktionsaenderungen. Kalender, Strecken und Statistik sind isoliert gerendert; Saison/ALL TIME/Teams/Records, Saisonloeschen, Cursor-Autoadvance, Records-Abstaende und Teamvergleich-Abstaende enthalten. Neue Erweiterungen ab einer neuen Versionslinie.
