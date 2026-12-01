@@ -1,2 +1,2 @@
-RaceCompanion 25/26 V2.5.20 CALENDAR HOTFIX
-Neu auf der stabilen V2.5.14 HOTFIX-Basis aufgebaut, um den erneut aufgetretenen Kalender-/Renderfehler zu vermeiden. Zentrale render()- und Kalenderlogik aus dem Hotfix unveraendert uebernommen. Sichere spaetere Patches neu aufgesetzt: Android Cursor-Autoadvance, ALL TIME Handler, 7px Kalenderabstand und minimales Button-Press-Feedback. Keine Aenderung an Rennen oder Zeitfahrdaten.
+RaceCompanion 25/26 V2.5.21 CALENDAR ISOLATION HOTFIX
+Kalender beim Oeffnen von der allgemeinen render()-Kette entkoppelt. Saisonliste wird lokal validiert/repariert, Jahresauswahl neu aufgebaut und alle 25 Strecken direkt gerendert. Ein Catch-Fallback zeigt selbst bei einem Kalender-Laufzeitfehler 2025/2026 und alle Strecken. Rennen und Zeitfahrdaten werden nicht geloescht.

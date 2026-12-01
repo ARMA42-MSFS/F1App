@@ -1,0 +1,10 @@
+PASS calendar route executes before general render
+PASS calendar early return prevents external render failure
+PASS seasons locally validated
+PASS year selector rebuilt
+PASS TRACKS mapped in normal renderer
+PASS TRACKS mapped in fallback renderer
+PASS no race/timeTrial deletion
+PASS JS syntax
+PASS SW syntax
+PASS ZIP integrity
