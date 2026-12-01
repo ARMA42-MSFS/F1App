@@ -1,2 +1,2 @@
-RaceCompanion 25/26 V3.16.1 PREMIUM FINAL
-Premium Motorsport Cockpit: Graphit/Anthrazit, Smoke Glass, Titan/Silber und Racing-Rot. Bestehende Datenkeys und Funktionslogik bleiben unveraendert.
+RaceCompanion 25/26 V3.16.2 PREMIUM FINAL
+Premium Motorsport Cockpit with new RC premium app logo. App logic and stored data schema unchanged. PWA cache bumped for reliable Android icon refresh.
