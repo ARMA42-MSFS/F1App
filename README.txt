@@ -1,2 +1,2 @@
-RaceCompanion 25/26 V2.5.14 HOTFIX
-Zentrale Renderlogik wiederhergestellt. Fehlende render()-Funktion, defekte renderForm-Rekursion und undefinierte Variablen entfernt. Sichere Navigation und Renderer fuer Home, Statistik, Kalender, Strecken, Saisons, Vergleich, Teamvergleich, Records und Datenstatus hergestellt. Saison-Reparatur aus V2.5.13 bleibt erhalten. Rennen und Zeitfahr-Rekorde werden nicht geloescht.
+RaceCompanion 25/26 V2.5.18
+Kalender: zwischen den einzelnen Rennen jetzt 7 px Abstand. Letzter Kalendereintrag ohne zusaetzlichen unteren Abstand. Sonstige Kalenderdarstellung, ALL TIME Fix, Records-Layout und Cursor-Hotfix unveraendert.
