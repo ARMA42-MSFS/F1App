@@ -1,2 +1,2 @@
-RaceCompanion V3.16.3.2 STATS HOTFIX
-Statistikschalter: vier eindeutige Ansichten, Team- und Eventfilter, leere Zustaende, Session-Daten aus f1sessions. Session-Speicherlogik der V3.16.3.1 unveraendert.
+RaceCompanion 25/26 V3.16.3.4 PREMIUM FINAL
+Freigegebene PWA-Baseline auf Grundlage des getesteten Backup-Hotfixes. Session-Speicherung, Statistik- und Backup-Funktionen unveraendert. Android-PWA-Praxistest vom Nutzer bestaetigt. Keine APK/Play-Store-Version.
