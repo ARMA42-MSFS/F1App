@@ -1,2 +1,2 @@
-RaceCompanion V3.16.3.1 SESSION HOTFIX
-Fix: independent session save, no overwrite of unrelated sessions, atomic in-memory commit after localStorage success, rollback attempt on storage failure, reset of empty positions, preservation of older races. Full backup includes f1sessions.
+RaceCompanion V3.16.3.2 STATS HOTFIX
+Statistikschalter: vier eindeutige Ansichten, Team- und Eventfilter, leere Zustaende, Session-Daten aus f1sessions. Session-Speicherlogik der V3.16.3.1 unveraendert.
