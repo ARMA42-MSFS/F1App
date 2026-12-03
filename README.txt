@@ -1,1 +1,1 @@
-RaceCompanion V3.17.0 PREMIUM RC: Race Weekend dashboard, collapsible sessions, session navigation, sprint stats, track history via existing track detail, safety snapshots, premium calendar filter, season highlights, search, mobile improvements, performance trend, and 3 themes. No schema change to existing race/session records.
+RaceCompanion V3.17.1 RC: DNF, DNS, DSQ accepted in Race and Sprint; fastest lap optional for these results, if entered must be valid. Session backup validation updated. Existing data untouched.
