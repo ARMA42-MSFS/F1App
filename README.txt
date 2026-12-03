@@ -1,1 +1,1 @@
-RaceCompanion V3.17.1 RC: DNF, DNS, DSQ accepted in Race and Sprint; fastest lap optional for these results, if entered must be valid. Session backup validation updated. Existing data untouched.
+RaceCompanion V3.17.2 RC: DNF/DNS/DSQ statistics, finish rate and failure breakdowns; premium touch/toast UX; read-only data integrity audit. Session and backup schema unchanged.
